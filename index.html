@@ -1,47 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sketchbook Selects</title>
-  
-  <!-- p5.js Library -->
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
-  
-  <!-- Link to CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-  <!-- SLIDE-OUT INFO PANEL -->
   <div id="info-panel">
     <div class="close-btn" onclick="toggleInfo()">✕</div>
     <h2>Sketchbook Selects</h2>
     <p>
-I sketch to observe. <br>
-I sketch to plan.<br>
-I sketch to remember.<br>
-I sketch cause I’m bored.<br>
-I sketch my thoughts. <br>
-I sketch characters I like. <br>
-I sketch to understand.<br>
-I sketch to improve.<br>
-I sketch with friends.<br>
-I sketch my friends.<br>
-I sketch at museums.<br>
-I sketch at events.<br>
-I sketch cause I like to.<br>
+      I sketch to observe. <br>
+      I sketch to plan.<br>
+      I sketch to remember.<br>
+      I sketch cause I’m bored.<br>
+      I sketch my thoughts. <br>
+      I sketch characters I like. <br>
+      I sketch to understand.<br>
+      I sketch to improve.<br>
+      I sketch with friends.<br>
+      I sketch my friends.<br>
+      I sketch at museums.<br>
+      I sketch at events.<br>
+      I sketch cause I like to.<br>
     </p>
     <p>
       Made using p5.js and WEBGL.
     </p>
   </div>
 
-  <!-- MAIN UI OVERLAY -->
   <div id="ui-container">
     <div class="title">Sketchbook Selects</div>
-    
+
     <div class="tabs">
       <div class="tab" onclick="toggleInfo()">Info</div>
       <div class="tab" onclick="console.log('Menu clicked')">Menu</div>
@@ -55,7 +50,7 @@ I sketch cause I like to.<br>
     </div>
   </div>
 
-  <!-- Link to JavaScript -->
   <script src="script.js"></script>
 </body>
+
 </html>

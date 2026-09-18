@@ -1,6 +1,6 @@
 body { 
   margin: 0; 
-  background-color: #000; 
+  background-color: #000000; 
   overflow: hidden; 
   font-family: sans-serif; 
   color: white; 
@@ -10,7 +10,6 @@ canvas {
   display: block; 
 }
 
-/* UI Overlay Container */
 #ui-container {
   position: absolute;
   bottom: 30px;
@@ -55,7 +54,6 @@ canvas {
   opacity: 0.5;
 }
 
-/* SLIDE-OUT PANEL */
 #info-panel {
   position: fixed;
   top: 0;
